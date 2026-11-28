@@ -1,0 +1,354 @@
+state,program_year,schedule,status,category,material_class,rate_usd_per_lb,source
+OR,2026,2026 (calendar program year),final,Newspapers,Printing and Writing Paper,0.05,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Newsprint (inserts and circulars),Printing and Writing Paper,0.05,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"Magazines, Catalogs and Directories",Printing and Writing Paper,0.05,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Paper for General Use,Printing and Writing Paper,0.05,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Other Printed Materials,Printing and Writing Paper,0.05,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Glass Bottles and Jars & Other Containers,Glass and Ceramics,0.1,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Ceramic - All Forms,Glass and Ceramics,1.11,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Aluminum Containers,Metal,0.06,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Aluminum Foil and Molded Containers,Metal,0.24,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Aluminum Aerosol Containers,Metal,0.64,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Aluminum - Other Forms,Metal,0.78,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Steel Containers,Metal,0.1,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Steel Aerosol Containers,Metal,0.64,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Steel - Other Forms,Metal,0.68,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Metal - Small Format,Metal,0.26,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Pressurized cylinders,Metal,0.62,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Aseptic and Gable-top Cartons,Paper/Fiber,0.17,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Kraft Paper,Paper/Fiber,0.08,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Corrugated Cardboard,Paper/Fiber,0.08,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Corrugated Cardboard (Tertiary/transport) non-consumer,Paper/Fiber,0.0,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Paperboard,Paper/Fiber,0.08,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Polycoated Paperboard,Paper/Fiber,0.48,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Other Paper Laminates,Paper/Fiber,0.51,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Other Paper Packaging,Paper/Fiber,0.08,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Paper - Small Format,Paper/Fiber,0.44,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"PET (#1) - Bottles, Jugs, and Jars (Clear/Natural)",Plastic - Rigid,0.25,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"PET (#1) - Bottles, Jugs, and Jars (Pigmented/Color)",Plastic - Rigid,0.67,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"PET (#1) - Thermoformed Containers, Cups, Plates, Trays",Plastic - Rigid,0.57,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PET (#1) - Tubs,Plastic - Rigid,0.5,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PET (#1) - Other Rigid Items,Plastic - Rigid,0.7,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PET (#1) - Lids,Plastic - Rigid,0.6,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"HDPE (#2) - Bottles, Jugs and Jars (Clear/Natural)",Plastic - Rigid,0.09,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"HDPE (#2) - Bottles, Jugs and Jars (Pigmented/Color)",Plastic - Rigid,0.32,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,HDPE (#2) - Pails & Buckets,Plastic - Rigid,0.18,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"HDPE (#2) - Tubs, Nursery (plant) pots & trays",Plastic - Rigid,0.35,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"HDPE (#2) - Package Handles, Lids",Plastic - Rigid,0.29,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,HDPE (#2) - Other Rigid Items,Plastic - Rigid,0.66,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PVC (#3) - Rigid Items,Plastic - Rigid,0.97,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"LDPE (#4) - Bottles, Jugs and Jars",Plastic - Rigid,0.66,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,LDPE (#4) - Lids,Plastic - Rigid,0.29,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,LDPE (#4) - Other Rigid Items,Plastic - Rigid,0.66,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"PP (#5) - Bottles, Jugs and Jars",Plastic - Rigid,0.38,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"PP (#5) - Other Rigid Containers, Cups, Plates, Trays (non-nursery (plant))",Plastic - Rigid,0.62,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PP (#5) - Lids,Plastic - Rigid,0.29,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"PP (#5) - Tubs, Pails and Buckets, Nursery (plant) pots & trays",Plastic - Rigid,0.19,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PP (#5) - Other Rigid Items,Plastic - Rigid,0.66,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"PS (#6) Expanded/Foamed Hinged Containers, Plates, Cups, Tubs, Trays, and Other Foamed Containers",Plastic - Rigid,1.38,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PS (#6) White Expanded/Foamed Cushioning,Plastic - Rigid,0.72,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PS (#6) Colored Expanded/Foamed Cushioning,Plastic - Rigid,1.38,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PS (#6) Rigid Non-Expanded,Plastic - Rigid,0.97,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"PLA, PHA, PHB - Rigid Items",Plastic - Rigid,0.97,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Other/Mixed Rigid Plastic,Plastic - Rigid,0.97,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,HDPE (#2)/LDPE (#4) Flexible and Film Items,Plastic - Flexible,0.43,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,HDPE (#2)/LDPE (#4) (Pallet Wrap) non-consumer,Plastic - Flexible,0.34,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,PP (#5) Flexible and Film Items,Plastic - Flexible,1.02,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"PLA, PHA, PHB - Flexible and Film Items",Plastic - Flexible,1.02,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Plastic Laminates and Other Flexible Plastic Packaging,Plastic - Flexible,1.02,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Plastic - Small Format,Plastic - Other,0.28,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,"Plastic containers for motor oil, antifreeze, or other automotive fluids, pesticides or herbicides, or other hazardous materials (flammable, corrosive, reactive, toxic)",Plastic - Other,0.63,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2026,2026 (calendar program year),final,Wood and Other Organic Materials,Wood and Other Organic Materials,1.05,https://circularactionalliance.org/s/OR-2026-Fee-Schedule-Public.pdf
+OR,2027,2027 (calendar program year),final,Newspapers,Printing and Writing Paper,0.01,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Newsprint (inserts and circulars),Printing and Writing Paper,0.01,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"Magazines, Catalogs and Directories",Printing and Writing Paper,0.01,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Paper for General Use,Printing and Writing Paper,0.01,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Other Printed Materials,Printing and Writing Paper,0.01,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Glass Bottles and Jars & Other Containers,Glass and Ceramics,0.0,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Ceramic - All Forms,Glass and Ceramics,0.83,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Aluminum Containers,Metal,-0.09,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Aluminum Foil and Molded Containers,Metal,0.11,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Aluminum Aerosol Containers,Metal,0.33,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Aluminum - Other Forms,Metal,0.34,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Steel Containers,Metal,0.04,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Steel Aerosol Containers,Metal,0.33,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Steel - Other Forms,Metal,0.34,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Metal - Small Format,Metal,0.07,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Pressurized cylinders,Metal,0.36,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Aseptic and Gable-top Cartons,Paper/Fiber,0.03,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Kraft Paper,Paper/Fiber,0.02,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Corrugated Cardboard,Paper/Fiber,0.02,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Corrugated Cardboard (Tertiary/transport) non-consumer,Paper/Fiber,0.0,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Paperboard,Paper/Fiber,0.05,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Polycoated Paperboard,Paper/Fiber,0.34,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Other Paper Laminates,Paper/Fiber,0.32,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Other Paper Packaging - Molded Pulp Food Serviceware,Paper/Fiber,0.43,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Other Paper Packaging,Paper/Fiber,0.05,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Paper - Small Format,Paper/Fiber,0.15,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"PET (#1) - Bottles, Jugs, and Jars (Clear/Natural)",Plastic - Rigid,0.19,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"PET (#1) - Bottles, Jugs, and Jars (Pigmented/Color)",Plastic - Rigid,0.53,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PET (#1) - Tubs,Plastic - Rigid,0.21,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"PET (#1) - Thermoformed Containers, Cups, Plates, Trays",Plastic - Rigid,0.29,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PET (#1) - Lids,Plastic - Rigid,0.39,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PET (#1) - Other Rigid Items,Plastic - Rigid,0.48,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"HDPE (#2) - Bottles, Jugs and Jars (Clear/Natural)",Plastic - Rigid,-0.04,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"HDPE (#2) - Bottles, Jugs and Jars (Pigmented/Color)",Plastic - Rigid,0.2,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,HDPE (#2) - Pails & Buckets,Plastic - Rigid,0.1,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"HDPE (#2) - Tubs, Nursery (plant) pots & trays",Plastic - Rigid,0.18,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"HDPE (#2) - Package Handles, Lids",Plastic - Rigid,0.13,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,HDPE (#2) - Other Rigid Items,Plastic - Rigid,0.51,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PVC (#3) - Rigid Items,Plastic - Rigid,0.44,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"LDPE (#4) - Bottles, Jugs and Jars",Plastic - Rigid,0.51,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,LDPE (#4) - Lids,Plastic - Rigid,0.13,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,LDPE (#4) - Other Rigid Items,Plastic - Rigid,0.51,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"PP (#5) - Bottles, Jugs and Jars",Plastic - Rigid,0.21,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"PP (#5) - Tubs, Pails and Buckets, Nursery (plant) pots & trays",Plastic - Rigid,0.11,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PP (#5) - Lids,Plastic - Rigid,0.13,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"PP (#5) - Other Rigid Containers, Cups, Plates, Trays (non-nursery (plant))",Plastic - Rigid,0.4,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PP (#5) - Other Rigid Items,Plastic - Rigid,0.51,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"PS (#6) Expanded/Foamed Hinged Containers, Plates, Cups, Tubs, Trays, and Other Foamed Containers",Plastic - Rigid,0.74,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PS (#6) White Expanded/Foamed Cushioning,Plastic - Rigid,0.59,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PS (#6) Colored Expanded/Foamed Cushioning,Plastic - Rigid,0.74,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PS (#6) Rigid Non-Expanded,Plastic - Rigid,0.44,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"PLA, PHA, PHB - Rigid Items",Plastic - Rigid,0.44,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Other/Mixed Rigid Plastic,Plastic - Rigid,0.44,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,HDPE (#2)/LDPE (#4) Flexible and Film Items,Plastic - Flexible,0.12,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,HDPE (#2)/LDPE (#4) (Pallet Wrap) non-consumer,Plastic - Flexible,0.12,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,PP (#5) Flexible and Film Items,Plastic - Flexible,0.56,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"PLA, PHA, PHB - Flexible and Film Items",Plastic - Flexible,0.56,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Plastic Laminates and Other Flexible Plastic Packaging,Plastic - Flexible,0.56,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"Plastic - Small Format - PE and PP caps and lids, HDPE package handles",Plastic - Other,0.41,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Plastic - Small Format,Plastic - Other,0.78,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,"Plastic containers for motor oil, antifreeze, or other automotive fluids, pesticides or herbicides, or other hazardous materials (flammable, corrosive, reactive, toxic)",Plastic - Other,0.48,https://circularactionalliance.org/or-2027-producer-fees
+OR,2027,2027 (calendar program year),final,Wood and Other Organic Materials,Wood and Other Organic Materials,0.48,https://circularactionalliance.org/or-2027-producer-fees
+CO,2026,2026 (calendar program year),final,Newspapers,Paper Products,0.06,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Newsprint (inserts and circulars),Paper Products,0.06,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Magazines and Catalogs & Directories,Paper Products,0.06,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Paper for General Use,Paper Products,0.06,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Other Printed Materials,Paper Products,0.06,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Glass Bottles and Jars & Other Containers,Glass and Ceramic,0.04,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Ceramic - All Forms,Glass and Ceramic,0.47,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Aluminum Containers,Metal,0.02,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Aluminum Foil and Molded Containers,Metal,0.34,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Aluminum Aerosol Containers,Metal,0.14,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Aluminum - Other Forms,Metal,0.33,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Steel Containers,Metal,0.07,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Steel Aerosol Containers,Metal,0.14,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Steel - Other Forms,Metal,0.34,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Metal - Small Format,Metal,0.32,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Pressurized Cylinders,Metal,0.37,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Aseptic and Gable-top Cartons,Paper/Fiber,0.13,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Kraft Paper,Paper/Fiber,0.08,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Corrugated Cardboard,Paper/Fiber,0.08,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Waxed Corrugated Cardboard,Paper/Fiber,0.25,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Paperboard,Paper/Fiber,0.08,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Polycoated Paperboard,Paper/Fiber,0.2,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Other Paper Laminates,Paper/Fiber,0.3,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Other Paper Packaging - Molded Pulp Food Serviceware,Paper/Fiber,0.26,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Other Paper Packaging,Paper/Fiber,0.13,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Paper - Small Format,Paper/Fiber,0.22,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"PET (#1) - Bottles, Jugs, and Jars (Clear/Natural)",Plastic - Rigid,0.15,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"PET (#1) - Bottles, Jugs, and Jars (Pigmented/Color)",Plastic - Rigid,0.43,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"PET (#1) - Other Rigid Containers, Cups, Lids, Plates, Trays, Tubs (Clear/Natural)",Plastic - Rigid,0.17,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"PET (#1) - Other Rigid Containers, Cups, Lids, Plates, Trays, Tubs (Pigmented/Color)",Plastic - Rigid,0.5,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,PET (#1) - Other Rigid Items,Plastic - Rigid,0.5,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"HDPE (#2) - Bottles, Jugs and Jars (Clear/Natural)",Plastic - Rigid,0.14,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"HDPE (#2) - Bottles, Jugs and Jars (Pigmented/Color)",Plastic - Rigid,0.23,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,HDPE (#2) - Pails & Buckets,Plastic - Rigid,0.28,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,HDPE (#2) - Tubs,Plastic - Rigid,0.25,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,HDPE (#2) - Nursery (plant) pots & trays,Plastic - Rigid,0.79,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,HDPE (#2) - Squeeze Tubes,Plastic - Rigid,0.71,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,HDPE (#2) - Other Rigid Items,Plastic - Rigid,0.31,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,PVC (#3) - Rigid Items,Plastic - Rigid,0.81,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"LDPE (#4) - Bottles, Jugs and Jars",Plastic - Rigid,0.5,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,LDPE (#4) - Other Rigid Items,Plastic - Rigid,0.55,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"PP (#5) - Bottles, Jugs and Jars",Plastic - Rigid,0.2,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"PP (#5) - Containers, Cups, Lids, Plates, Trays, Tubs",Plastic - Rigid,0.2,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,PP (#5) - Nursery (plant) pots & trays,Plastic - Rigid,0.79,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,PP (#5) - Squeeze Tubes,Plastic - Rigid,0.73,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,PP (#5) - Other Rigid Items,Plastic - Rigid,0.25,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,"PS (#6) - Expanded/Foamed Hinged Containers, Plates, Cups, Tubs, Trays, and Other Foamed Containers",Plastic - Rigid,1.72,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,PS (#6) - White Expanded/Foamed Cushioning,Plastic - Rigid,1.56,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,PS (#6) - Colored Expanded/Foamed Cushioning,Plastic - Rigid,1.72,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,PS (#6) - Rigid Non-Expanded,Plastic - Rigid,0.78,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Other/Mixed Rigid Plastic,Plastic - Rigid,0.78,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,HDPE (#2)/LDPE (#4) Flexible and Film Items,Plastic - Flexible,0.48,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,PP (#5) Flexible and Film Items,Plastic - Flexible,0.64,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Plastic Laminates and Other Flexible Plastic Packaging,Plastic - Flexible,0.74,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Plastic - Small Format,Plastic - Other,0.52,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Plastic Packaging - Hazardous or Special Products,Plastic - Other,0.52,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Wood and Other Organic Materials,Wood and Other Organic Materials,0.84,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Paper - Certified to ASTM D8410-22,Certified Compostable Packaging and Food Service Ware,0.32,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Plastic and Polymer Coated Substrates - Certified to ASTM D6868-21,Certified Compostable Packaging and Food Service Ware,0.26,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Rigid Plastic - Certified to ASTM D6400-23,Certified Compostable Packaging and Food Service Ware,0.27,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2026,2026 (calendar program year),final,Flexible Plastic - Certified to ASTM D6400-23,Certified Compostable Packaging and Food Service Ware,0.31,https://circularactionalliance.org/s/CO-2026-Dues-Schedule-Public.pdf
+CO,2027,2027 (calendar program year),final,Newspapers,Paper Products,0.08,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Newsprint (inserts and circulars),Paper Products,0.08,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Magazines and Catalogs & Directories,Paper Products,0.08,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Paper for General Use,Paper Products,0.08,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Other Printed Materials,Paper Products,0.08,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Glass Bottles and Jars & Other Containers,Glass and Ceramic,0.05,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Ceramic - All Forms,Glass and Ceramic,0.55,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Aluminum Containers,Metal,0.05,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Aluminum Foil and Molded Containers,Metal,0.39,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Aluminum Aerosol Containers,Metal,0.17,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Aluminum - Other Forms,Metal,0.39,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Steel Containers,Metal,0.11,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Steel Aerosol Containers,Metal,0.17,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Steel - Other Forms,Metal,0.41,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Metal - Small Format,Metal,0.33,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Pressurized Cylinders,Metal,0.43,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Aseptic and Gable-top Cartons,Paper/Fiber,0.14,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Kraft Paper,Paper/Fiber,0.09,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Corrugated Cardboard,Paper/Fiber,0.1,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Waxed Corrugated Cardboard,Paper/Fiber,0.32,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Paperboard,Paper/Fiber,0.09,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Polycoated Paperboard,Paper/Fiber,0.25,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Other Paper Laminates,Paper/Fiber,0.36,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Other Paper Packaging - Molded Pulp Food Serviceware,Paper/Fiber,0.35,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Other Paper Packaging,Paper/Fiber,0.15,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Paper - Small Format,Paper/Fiber,0.21,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"PET (#1) - Bottles, Jugs, and Jars (Clear/Natural)",Plastic - Rigid,0.18,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"PET (#1) - Bottles, Jugs, and Jars (Pigmented/Color)",Plastic - Rigid,0.42,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"PET (#1) - Other Rigid Containers, Cups, Lids, Plates, Trays, Tubs (Clear/Natural)",Plastic - Rigid,0.19,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"PET (#1) - Other Rigid Containers, Cups, Lids, Plates, Trays, Tubs (Pigmented/Color)",Plastic - Rigid,0.44,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,PET (#1) - Other Rigid Items,Plastic - Rigid,0.45,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"HDPE (#2) - Bottles, Jugs and Jars (Clear/Natural)",Plastic - Rigid,0.22,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"HDPE (#2) - Bottles, Jugs and Jars (Pigmented/Color)",Plastic - Rigid,0.27,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,HDPE (#2) - Pails & Buckets,Plastic - Rigid,0.32,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,HDPE (#2) - Tubs,Plastic - Rigid,0.25,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,HDPE (#2) - Nursery (plant) pots & trays,Plastic - Rigid,0.4,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,HDPE (#2) - Squeeze Tubes,Plastic - Rigid,0.69,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,HDPE (#2) - Other Rigid Items,Plastic - Rigid,0.35,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,PVC (#3) - Rigid Items,Plastic - Rigid,0.81,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"LDPE (#4) - Bottles, Jugs and Jars",Plastic - Rigid,0.43,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,LDPE (#4) - Other Rigid Items,Plastic - Rigid,0.59,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"PP (#5) - Bottles, Jugs and Jars",Plastic - Rigid,0.21,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"PP (#5) - Containers, Cups, Lids, Plates, Trays, Tubs",Plastic - Rigid,0.21,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,PP (#5) - Nursery (plant) pots & trays,Plastic - Rigid,0.4,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,PP (#5) - Squeeze Tubes,Plastic - Rigid,0.58,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,PP (#5) - Other Rigid Items,Plastic - Rigid,0.25,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,"PS (#6) - Expanded/Foamed Hinged Containers, Plates, Cups, Tubs, Trays, and Other Foamed Containers",Plastic - Rigid,2.09,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,PS (#6) - White Expanded/Foamed Cushioning,Plastic - Rigid,1.9,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,PS (#6) - Colored Expanded/Foamed Cushioning,Plastic - Rigid,2.09,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,PS (#6) - Rigid Non-Expanded,Plastic - Rigid,0.77,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Other/Mixed Rigid Plastic,Plastic - Rigid,0.77,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,HDPE (#2)/LDPE (#4) Flexible and Film Items,Plastic - Flexible,0.62,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,PP (#5) Flexible and Film Items,Plastic - Flexible,0.69,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Plastic Laminates and Other Flexible Plastic Packaging,Plastic - Flexible,0.78,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Plastic - Small Format,Plastic - Other,0.66,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Plastic Packaging - Hazardous or Special Products,Plastic - Other,0.66,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Wood and Other Organic Materials,Wood and Other Organic Materials,0.88,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Paper - Certified to ASTM D8410-22,Certified Compostable Packaging and Food Service Ware,0.27,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Plastic and Polymer Coated Substrates - Certified to ASTM D6868-21,Certified Compostable Packaging and Food Service Ware,0.27,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Rigid Plastic - Certified to ASTM D6400-23,Certified Compostable Packaging and Food Service Ware,0.27,https://circularactionalliance.org/co-2027-producer-dues
+CO,2027,2027 (calendar program year),final,Flexible Plastic - Certified to ASTM D6400-23,Certified Compostable Packaging and Food Service Ware,0.27,https://circularactionalliance.org/co-2027-producer-dues
+CA,2026,2026 early fees (program year 2026),early fees,Glass and Ceramics,,0.003,https://circularactionalliance.org/s/CA-2026-Early-Fee-Schedule.pdf
+CA,2026,2026 early fees (program year 2026),early fees,Metal,,0.008,https://circularactionalliance.org/s/CA-2026-Early-Fee-Schedule.pdf
+CA,2026,2026 early fees (program year 2026),early fees,Paper/Fiber,,0.004,https://circularactionalliance.org/s/CA-2026-Early-Fee-Schedule.pdf
+CA,2026,2026 early fees (program year 2026),early fees,Plastic - Rigid,,0.013,https://circularactionalliance.org/s/CA-2026-Early-Fee-Schedule.pdf
+CA,2026,2026 early fees (program year 2026),early fees,Plastic - Flexible,,0.025,https://circularactionalliance.org/s/CA-2026-Early-Fee-Schedule.pdf
+CA,2026,2026 early fees (program year 2026),early fees,Wood and Other Organic Materials,,0.008,https://circularactionalliance.org/s/CA-2026-Early-Fee-Schedule.pdf
+CA,2027,2027 (program year),proposed,25_G1N - Glass - Bottles and Jars w/o plastic component,Glass,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_G1P - Glass - Bottles and Jars w/plastic component,Glass,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_G2N - Glass - Other Forms w/o plastic component,Glass,0.14,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_G2P - Glass - Other Forms w/plastic component,Glass,0.14,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_G3N - Glass - Small - Two or more sides measuring 2” or less w/o plastic component,Glass,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_G3P - Glass - Small - Two or more sides measuring 2” or less w/ plastic component,Glass,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_C1N - Ceramic - All Forms w/o plastic component,Ceramic,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_C1P - Ceramic - All Forms w/plastic component,Ceramic,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_C2N - Ceramic - Small - Two or more sides measuring 2” or less w/o plastic component,Ceramic,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_C2P - Ceramic - Small - Two or more sides measuring 2” or less w/ plastic component,Ceramic,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M1N - Aluminum - Non-aerosol Container w/o plastic component,Metal,0.01,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M1P - Aluminum - Non-aerosol Container w/plastic component,Metal,0.01,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M2N - Aluminum - Foil sheets w/o plastic component,Metal,0.17,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M2P - Aluminum - Foil sheets w/plastic component,Metal,0.17,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M3N - Aluminum - Foil Molded Containers w/o plastic component,Metal,0.11,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M3P - Aluminum - Foil Molded Containers w/plastic component,Metal,0.11,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M4P - Aluminum - Aerosol Can w/plastic component,Metal,0.08,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M5N - Aluminum - Other Forms w/o plastic component,Metal,0.16,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M5P - Aluminum - Other Forms w/plastic component,Metal,0.16,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M6N - Tin/Steel/Bimetal - Non-aerosol Container w/o plastic component,Metal,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M6P - Tin/Steel/Bimetal - Non-aerosol Container w/ plastic component,Metal,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M7P - Tin/Steel/Bimetal - Aerosol Can w/plastic component,Metal,0.08,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M8N - Tin/Steel/Bimetal - Other Forms w/o plastic component,Metal,0.05,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M8P - Tin/Steel/Bimetal - Other Forms w/plastic component,Metal,0.05,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M9N - Other Nonferrous - All Forms w/o plastic component,Metal,0.19,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M9P - Other Nonferrous - All Forms w/plastic component,Metal,0.19,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M10N - Other Ferrous - All Forms w/o plastic component,Metal,0.16,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M10P - Other Ferrous - All Forms w/plastic component,Metal,0.16,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M12N - Metal - Small - Two or more sides measuring 2” or less w/o plastic component,Metal,0.17,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_M12P - Metal - Small - Two or more sides measuring 2” or less w/plastic component,Metal,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF1N - Paper/Fiber - Kraft Paper - All Forms w/o plastic component,Paper/Fiber,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF1P - Paper/Fiber - Kraft Paper - All Forms w/ plastic component,Paper/Fiber,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF14N - Paper/Fiber - Molded Fiber - All Forms w/o plastic component,Paper/Fiber,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF14P - Paper/Fiber - Molded Fiber - All Forms w/ plastic component,Paper/Fiber,0.08,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF15P - Paper/Fiber - Aseptic Cartons,Paper/Fiber,0.07,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF5P - Paper/Fiber - Gable-top Cartons,Paper/Fiber,0.07,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF7P - Paper/Fiber - Multi-Material Laminate - Other Forms w/plastic component,Paper/Fiber,0.17,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF8N - Paper/Fiber - Waxed Cardboard w/o plastic component,Paper/Fiber,0.04,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF8P - Paper/Fiber - Waxed Cardboard w/plastic component,Paper/Fiber,0.19,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF9N - Paper/Fiber - Cardboard w/o plastic component,Paper/Fiber,0.03,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF9P - Paper/Fiber - Cardboard w/plastic component,Paper/Fiber,0.03,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF10N - Paper/Fiber - Paperboard - All Forms w/o plastic component,Paper/Fiber,0.02,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF10P - Paper/Fiber - Paperboard - All Forms w/ plastic component,Paper/Fiber,0.05,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF17P - Paper/Fiber - Multi-Material Laminate - Paperboard with a Plastic Coating/Lining,Paper/Fiber,0.07,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF11N - Paper/Fiber - White Paper - All Forms w/o plastic component,Paper/Fiber,0.03,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF11P - Paper/Fiber - White Paper - All Forms w/ plastic component,Paper/Fiber,0.03,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF12N - Paper/Fiber - Other/Mixed Paper - All Forms w/o plastic component,Paper/Fiber,0.03,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF12P - Paper/Fiber - Other/Mixed Paper - All Forms w/plastic component,Paper/Fiber,0.03,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF16N - Paper/Fiber - Small - Two or more sides measuring 2” or less w/o plastic component,Paper/Fiber,0.04,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_PF16P - Paper/Fiber - Small - Two or more sides measuring 2” or less w/plastic component,Paper/Fiber,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P1P - PET (#1) - Bottles, Jugs, and Jars (Clear/Natural)",Plastic - Rigid,0.12,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P2P - PET (#1) - Bottles, Jugs, and Jars (Pigmented/Color)",Plastic - Rigid,0.13,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P38P - PET (#1) - Other Rigid Containers, Cups, Lids, Plates, Trays, Tubs",Plastic - Rigid,0.15,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P39P - PET (#1) - Other Rigid Items,Plastic - Rigid,0.19,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P6P - HDPE (#2) - Bottles, Jugs and Jars (Clear/Natural)",Plastic - Rigid,0.1,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P7P - HDPE (#2) - Bottles, Jugs and Jars (Pigmented/Color)",Plastic - Rigid,0.13,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P8P - HDPE (#2) - Pails & Buckets,Plastic - Rigid,0.16,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P40P - HDPE (#2) - Other Rigid Items,Plastic - Rigid,0.13,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P11P - PVC (#3) - Rigid Items,Plastic - Rigid,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P13P - LDPE (#4) - Bottles, Jugs and Jars",Plastic - Rigid,0.2,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P14P - LDPE (#4) - Other Rigid Items,Plastic - Rigid,0.2,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P17P - PP (#5) - Bottles, Jugs and Jars",Plastic - Rigid,0.16,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P41P - PP (#5) - Other Rigid Containers, Cups, Lids, Plates, Trays, Tubs",Plastic - Rigid,0.12,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P19P - PP (#5) - Utensils,Plastic - Rigid,0.18,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P20P - PP (#5) - Other Rigid Items,Plastic - Rigid,0.14,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P23P - PS (#6) - Expanded/Foamed Hinged Containers, Plates, Cups, Tubs, Trays, and Other Foamed Containers",Plastic - Rigid,0.14,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P42P - PS (#6) - Other Expanded/Foamed Forms,Plastic - Rigid,0.15,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P27P - PS (#6) - Utensils,Plastic - Rigid,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,"25_P43P - PS (#6) - Solid Hinged Containers, Plates, Cups, Tubs, Trays, and Other Solid Containers",Plastic - Rigid,0.12,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P44P - Plastics and Polymers Designed for Compostability - Rigid Items,Plastic - Rigid,0.08,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P35P - Other/Mixed Plastics - Rigid Items,Plastic - Rigid,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P5P - PET (#1) - Flexible and Film Items,Plastic - Flexible,0.25,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P10P - HDPE (#2) - Flexible and Film Items,Plastic - Flexible,0.26,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P12P - PVC (#3) - Flexible and Film Items,Plastic - Flexible,0.3,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P15P - LDPE (#4) - Clear Non-Bag Film,Plastic - Flexible,0.25,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P16P - LDPE (#4) - Other Flexible and Film Items,Plastic - Flexible,0.24,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P21P - PP (#5) - Clear Non-Bag Film,Plastic - Flexible,0.27,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P22P - PP (#5) - Other Flexible and Film Items,Plastic - Flexible,0.27,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P29P - PS (#6) - Flexible and Film Items,Plastic - Flexible,0.3,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P45P - Plastics and Polymers Designed for Compostability - Flexible and Film Items,Plastic - Flexible,0.24,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P46P - Multi-Material Laminate - Pouches and Envelopes,Plastic - Flexible,0.25,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P33P - Multi-Material Laminate - Other Forms,Plastic - Flexible,0.24,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P34P - Other/Mixed Plastics - Textiles,Plastic - Flexible,0.27,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P36P - Other/Mixed Plastics - Flexible and Film Items,Plastic - Flexible,0.24,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_P47P - Plastic - Small - Two or more sides measuring 2” or less,Plastic - Other,0.19,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO1N - Wood/Organics - All Untreated Forms w/o plastic component,Wood and Other Organic Materials,0.03,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO1P - Wood/Organics - All Untreated Forms w/ plastic component,Wood and Other Organic Materials,0.18,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO2N - Wood/Organics - All Treated or Painted Forms w/o plastic component,Wood and Other Organic Materials,0.18,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO2P - Wood/Organics - All Treated or Painted Forms w/plastic component,Wood and Other Organic Materials,0.18,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO3N - Wood/Organics - Textiles w/o plastic component,Wood and Other Organic Materials,0.18,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO3P - Wood/Organics - Textiles w/plastic component,Wood and Other Organic Materials,0.18,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO4N - Wood/Organics - Other Forms w/o plastic component,Wood and Other Organic Materials,0.03,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO4P - Wood/Organics - Other Forms w/plastic component,Wood and Other Organic Materials,0.18,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO6N - Wood/Organics - Small - Two or more sides measuring 2” or less w/o plastic component,Wood and Other Organic Materials,0.03,https://circularactionalliance.org/ca-2027-producer-fees
+CA,2027,2027 (program year),proposed,25_WO6P - Wood/Organics - Small - Two or more sides measuring 2” or less w/plastic component,Wood and Other Organic Materials,0.18,https://circularactionalliance.org/ca-2027-producer-fees
+WA,2027,2027 early fees,early fees,Printing & Writing Paper,,0.016,https://circularactionalliance.org/wa-2027-early-fees
+WA,2027,2027 early fees,early fees,Glass & Ceramics,,0.002,https://circularactionalliance.org/wa-2027-early-fees
+WA,2027,2027 early fees,early fees,Metal,,0.009,https://circularactionalliance.org/wa-2027-early-fees
+WA,2027,2027 early fees,early fees,Paper/Fiber,,0.005,https://circularactionalliance.org/wa-2027-early-fees
+WA,2027,2027 early fees,early fees,Rigid Plastic,,0.011,https://circularactionalliance.org/wa-2027-early-fees
+WA,2027,2027 early fees,early fees,Flexible Plastic,,0.025,https://circularactionalliance.org/wa-2027-early-fees
+WA,2027,2027 early fees,early fees,Wood & Other Organic Materials,,0.03,https://circularactionalliance.org/wa-2027-early-fees
+WA,2027,2027 early fees,early fees,Compostable Materials,,0.017,https://circularactionalliance.org/wa-2027-early-fees

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these open regulatory compliance datasets, please cite this repository and the primary source desk."
+title: "US & EU Regulatory Compliance Open Datasets and Remote MCP Endpoints (2026-2027)"
+version: "2026.11.28"
+date-released: "2026-11-28"
+license: "CC-BY-4.0"
+url: "https://github.com/farhanmunshi-ops/us-eu-compliance-open-datasets"
+authors:
+  - name: "EPR HQ, 5472 Desk, Import Certs, Warehouse Filings, and CRA for Devices Contributors"
+keywords:
+  - packaging-epr
+  - circular-action-alliance
+  - form-5472
+  - cpsc-certificates
+  - epcra-tier-ii
+  - eu-cyber-resilience-act
+  - mcp-server
+  - nlweb
+  - open-data

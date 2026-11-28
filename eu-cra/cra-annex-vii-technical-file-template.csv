@@ -1,0 +1,8 @@
+section,annex_vii_point,cra_article_ref,artifact_required,retention,owner_role
+General product description,Point 1,"Art. 13(12), Annex II","Model/firmware scope, intended purpose, photos, Annex II user instructions, support period",10 years or support period,Product / Compliance
+Design & vulnerability processes,Point 2,"Annex I Part II, Art. 14","Architecture diagram, SDLC, update delivery, VDP URL, ENISA SRP 24h runbook",10 years or support period,Security / PSIRT
+Cybersecurity risk assessment,Point 3,"Art. 13(2), Annex I Part I","Threat model, point-by-point Annex I Part I applicability matrix, zero-KEV pre-release check",10 years or support period,Embedded Security
+Support period rationale,Point 4,Art. 13(8),Written basis for support duration (>= 5 years unless shorter expected lifetime),10 years or support period,Product Management
+Standards & test reports,Points 5-6,"Art. 27, Art. 32","Applied standards (EN 18031, EN 40000, IEC 62443), lab/pentest reports, NB certificate if applicable",10 years or support period,QA / Test Lab
+Software Bill of Materials (SBOM),Point 7,"Annex I Part II(1), Art. 3(39)",Machine-readable CycloneDX or SPDX SBOM covering at least top-level dependencies,10 years or support period,Firmware / DevSecOps
+EU Declaration of Conformity,Point 8,"Art. 28, Annex V","Signed EU DoC identifying product, manufacturer, conformity module, and EU contact",10 years or support period,Legal / Executive
